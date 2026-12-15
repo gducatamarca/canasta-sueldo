@@ -112,16 +112,47 @@
   "fuentes": {
     "universitarios": "https://agduba.org.ar/wp-content/uploads/Escalafon_Docente_Universitario_102026.pdf",
     "preuniversitarios": "https://www.unraf.edu.ar/images/Portal_transparencia/Salarial/2026/instructivo-de-liquidacion-octubre-2026.pdf",
-    "preuniversitarios_UNS": "https://aduns.org/wp-content/uploads/sites/82/2026/11/Salarios-Preuniversitarios-Octubre-2026.pdf"
+    "preuniversitarios_UNS": "https://aduns.org/wp-content/uploads/sites/82/2026/11/Salarios-Preuniversitarios-Octubre-2026.pdf",
+    "instructivo_nacional": "https://fadiunc.org.ar/wp-content/uploads/2026/10/Instructivo-de-LiquidaciA%C2%B3n-Doc-y-No-Doc-Octubre-2026-1.pdf",
+    "adicionales_universitarios": "https://aduns.org/wp-content/uploads/sites/82/2026/11/Salarios-Universitarios-Octubre-2026.pdf"
   },
   "adicionales_universitarios": {
-    "doctorado": 0.2,
-    "maestria": 0.125,
+    "doctorado": 0.18,
+    "maestria": 0.08,
     "especializacion": 0.05
   },
   "adicionales_preuniversitarios": {
     "doctorado": 0.18,
     "maestria": 0.08,
     "especializacion": 0.05
+  },
+  "fecha_revision": "2026-12-15",
+  "garantia_universitaria": {
+    "vigente_desde": "2026-06",
+    "bruto_minimo": {
+      "Exclusiva": 1497941.97,
+      "Semiexclusiva": 748970.98,
+      "Simple": 374485.49
+    },
+    "cargos": [
+      "Ayudante de 1era."
+    ]
+  },
+  "comparativa": {
+    "periodo": "2026-10",
+    "dedicacion": "Semiexclusiva",
+    "cargo": "Ayudante de 1era.",
+    "cbt_hogar_2_gba": 1690000.41,
+    "cba_hogar_2_gba": 761261.45,
+    "fuente": "https://www.indec.gob.ar/uploads/informesdeprensa/canasta_11_26E40C7C2106.pdf"
+  },
+  "indicadores_indec": {
+    "periodo": "2026-11",
+    "publicacion": "2026-12-15",
+    "ipc_nacional_mensual_pct": 1.5,
+    "cbt_hogar_2_gba": 1697128.49,
+    "cba_hogar_2_gba": 757646.65,
+    "fuente_canastas": "https://www.indec.gob.ar/uploads/informesdeprensa/canasta_12_26222F03B4C5.pdf",
+    "fuente_ipc": "https://www.indec.gob.ar/uploads/informesdeprensa/ipc_12_26B18011914A.pdf"
   }
 }

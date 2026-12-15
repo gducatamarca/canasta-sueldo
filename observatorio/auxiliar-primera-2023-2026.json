@@ -1,0 +1,234 @@
+{
+  "cargo": "Auxiliar de Primera (Ayudante Diplomado), semiexclusiva de 20 horas",
+  "base": "2023-11",
+  "ultima_actualizacion": "2026-10",
+  "concepto": "Básico nominal de escala nacional sin antigüedad ni adicionales, por mes de vigencia.",
+  "fuente_ipc": "https://www.indec.gob.ar/ftp/cuadros/economia/serie_ipc_divisiones.csv",
+  "serie": [
+    {
+      "periodo": "2023-11",
+      "basico_nominal": 166860.74,
+      "ipc_nacional": 2816.0628,
+      "fuente_salarial": "https://adusanluis.org.ar/wp-content/uploads/2023/12/2023-11-16-Instructivo-noviembre-2023.pdf#page=2"
+    },
+    {
+      "periodo": "2023-12",
+      "basico_nominal": 176045.74,
+      "ipc_nacional": 3533.1922,
+      "fuente_salarial": "https://adusanluis.org.ar/wp-content/uploads/2024/03/2023-12-06-Instructivo-diciembre-2023-a-febrero-2024.pdf#page=2"
+    },
+    {
+      "periodo": "2024-01",
+      "basico_nominal": 176045.74,
+      "ipc_nacional": 4261.5324,
+      "fuente_salarial": "https://adusanluis.org.ar/wp-content/uploads/2024/03/2023-12-06-Instructivo-diciembre-2023-a-febrero-2024.pdf#page=2",
+      "nota": "Vigencia de diciembre sin aumento en enero, corroborada por el informe de ADU San Luis hasta marzo de 2026.",
+      "fuente_vigencia": "https://adusanluis.org.ar/wp-content/uploads/2026/04/Analisis-comparativo-entre-inflacion-y-actualizacion-de-los-haberes-docentes-de-las-universidades-nacionales-a-partir-de-diciembre-de-2023-hasta-marzo-2026.pdf"
+    },
+    {
+      "periodo": "2024-02",
+      "basico_nominal": 204212.74,
+      "ipc_nacional": 4825.7881,
+      "fuente_salarial": "https://agduba.org.ar/wp-content/uploads/Escalafon_Docente_Universitario_022024.pdf#page=5"
+    },
+    {
+      "periodo": "2024-03",
+      "basico_nominal": 228717.74,
+      "ipc_nacional": 5357.0929,
+      "fuente_salarial": "https://agduba.org.ar/wp-content/uploads/Escalafon_Docente_Universitario_032024.pdf#page=5"
+    },
+    {
+      "periodo": "2024-04",
+      "basico_nominal": 247014.74,
+      "ipc_nacional": 5830.227,
+      "fuente_salarial": "https://agduba.org.ar/wp-content/uploads/Escalafon_Docente_Universitario_042024.pdf#page=5"
+    },
+    {
+      "periodo": "2024-05",
+      "basico_nominal": 269245.74,
+      "ipc_nacional": 6073.717,
+      "fuente_salarial": "https://agduba.org.ar/wp-content/uploads/Escalafon_Docente_Universitario_052024.pdf#page=5"
+    },
+    {
+      "periodo": "2024-06",
+      "basico_nominal": 280014.74,
+      "ipc_nacional": 6351.715,
+      "fuente_salarial": "https://agduba.org.ar/wp-content/uploads/Escalafon_Docente_Universitario_062024.pdf#page=5"
+    },
+    {
+      "periodo": "2024-07",
+      "basico_nominal": 301015.84,
+      "ipc_nacional": 6607.748,
+      "fuente_salarial": "https://agduba.org.ar/wp-content/uploads/Escalafon_Docente_Universitario_072024.pdf#page=5"
+    },
+    {
+      "periodo": "2024-08",
+      "basico_nominal": 310046.31,
+      "ipc_nacional": 6883.441,
+      "fuente_salarial": "https://agduba.org.ar/wp-content/uploads/Escalafon_Docente_Universitario_082024.pdf#page=5"
+    },
+    {
+      "periodo": "2024-09",
+      "basico_nominal": 316247.23,
+      "ipc_nacional": 7122.242,
+      "fuente_salarial": "https://agduba.org.ar/wp-content/uploads/Escalafon_Docente_Universitario_092024.pdf#page=5"
+    },
+    {
+      "periodo": "2024-10",
+      "basico_nominal": 337752.04,
+      "ipc_nacional": 7313.954,
+      "fuente_salarial": "https://agduba.org.ar/wp-content/uploads/Escalafon_Docente_Universitario_102024.pdf#page=5"
+    },
+    {
+      "periodo": "2024-11",
+      "basico_nominal": 344507.04,
+      "ipc_nacional": 7491.431,
+      "fuente_salarial": "https://agduba.org.ar/wp-content/uploads/Escalafon_Docente_Universitario_112024.pdf#page=5"
+    },
+    {
+      "periodo": "2024-12",
+      "basico_nominal": 347952.04,
+      "ipc_nacional": 7694.0075,
+      "fuente_salarial": "https://adusanluis.org.ar/wp-content/uploads/2025/04/2024-12-12-Instructivo-diciembre-2024.pdf#page=2"
+    },
+    {
+      "periodo": "2025-01",
+      "basico_nominal": 353171.32,
+      "ipc_nacional": 7864.1257,
+      "fuente_salarial": "https://agduba.org.ar/wp-content/uploads/Escalafon_Docente_Universitario_012025.pdf#page=5"
+    },
+    {
+      "periodo": "2025-02",
+      "basico_nominal": 357409.37,
+      "ipc_nacional": 8052.9927,
+      "fuente_salarial": "https://agduba.org.ar/wp-content/uploads/Escalafon_Docente_Universitario_022025.pdf#page=5"
+    },
+    {
+      "periodo": "2025-03",
+      "basico_nominal": 362055.69,
+      "ipc_nacional": 8353.3158,
+      "fuente_salarial": "https://agduba.org.ar/wp-content/uploads/Escalafon_Docente_Universitario_032025.pdf#page=5"
+    },
+    {
+      "periodo": "2025-04",
+      "basico_nominal": 366762.41,
+      "ipc_nacional": 8585.6078,
+      "fuente_salarial": "https://agduba.org.ar/wp-content/uploads/Escalafon_Docente_Universitario_042025.pdf#page=5"
+    },
+    {
+      "periodo": "2025-05",
+      "basico_nominal": 371530.32,
+      "ipc_nacional": 8714.4871,
+      "fuente_salarial": "https://agduba.org.ar/wp-content/uploads/Escalafon_Docente_Universitario_052025.pdf#page=5"
+    },
+    {
+      "periodo": "2025-06",
+      "basico_nominal": 376360.21,
+      "ipc_nacional": 8855.5681,
+      "fuente_salarial": "https://agduba.org.ar/wp-content/uploads/Escalafon_Docente_Universitario_062025.pdf#page=5"
+    },
+    {
+      "periodo": "2025-07",
+      "basico_nominal": 381252.89,
+      "ipc_nacional": 9023.973,
+      "fuente_salarial": "https://agduba.org.ar/wp-content/uploads/Escalafon_Docente_Universitario_072025.pdf#page=5"
+    },
+    {
+      "periodo": "2025-08",
+      "basico_nominal": 386209.17,
+      "ipc_nacional": 9193.2441,
+      "fuente_salarial": "https://agduba.org.ar/wp-content/uploads/Escalafon_Docente_Universitario_082025.pdf#page=5"
+    },
+    {
+      "periodo": "2025-09",
+      "basico_nominal": 390843.68,
+      "ipc_nacional": 9384.0922,
+      "fuente_salarial": "https://agduba.org.ar/wp-content/uploads/Escalafon_Docente_Universitario_092025.pdf#page=5"
+    },
+    {
+      "periodo": "2025-10",
+      "basico_nominal": 395142.96,
+      "ipc_nacional": 9603.8623,
+      "fuente_salarial": "https://transparencia.uno.edu.ar/wp-content/uploads/2026/10/Instructivo-de-liquidacion-Octubre-2025.pdf#page=2"
+    },
+    {
+      "periodo": "2025-11",
+      "basico_nominal": 399489.53,
+      "ipc_nacional": 9841.3581,
+      "fuente_salarial": "https://www.unca.edu.ar/upload/24-escala_salarial_112025.pdf#page=2"
+    },
+    {
+      "periodo": "2025-12",
+      "basico_nominal": 407479.32,
+      "ipc_nacional": 10121.3715,
+      "fuente_salarial": "https://transparencia.uno.edu.ar/wp-content/uploads/2026/10/Instructivo-de-Liquidacion-Enero-a-Marzo-2026.pdf#page=2",
+      "nota": "Importe con vigencia desde diciembre, según el instructivo posterior del 23 de enero de 2026."
+    },
+    {
+      "periodo": "2026-01",
+      "basico_nominal": 417666.3,
+      "ipc_nacional": 10413.0309,
+      "fuente_salarial": "https://adusanluis.org.ar/wp-content/uploads/2026/04/2026-03-13-Instructivo-de-enero-a-marzo.pdf#page=2",
+      "nota": "Escala con vigencia en enero, según el instructivo del 13 de marzo de 2026."
+    },
+    {
+      "periodo": "2026-02",
+      "basico_nominal": 426854.95,
+      "ipc_nacional": 10714.6255,
+      "fuente_salarial": "https://adusanluis.org.ar/wp-content/uploads/2026/04/2026-03-13-Instructivo-de-enero-a-marzo.pdf#page=2",
+      "nota": "Escala con vigencia en febrero, según el instructivo del 13 de marzo de 2026."
+    },
+    {
+      "periodo": "2026-03",
+      "basico_nominal": 435392.04,
+      "ipc_nacional": 11077.0608,
+      "fuente_salarial": "https://adusanluis.org.ar/wp-content/uploads/2026/04/2026-03-13-Instructivo-de-enero-a-marzo.pdf#page=2"
+    },
+    {
+      "periodo": "2026-04",
+      "basico_nominal": 442793.7,
+      "ipc_nacional": 11363.0904,
+      "fuente_salarial": "https://agduba.org.ar/wp-content/uploads/Escalafon_Docente_Universitario_042026.pdf#page=5"
+    },
+    {
+      "periodo": "2026-05",
+      "basico_nominal": 449435.6,
+      "ipc_nacional": 11607.3937,
+      "fuente_salarial": "https://agduba.org.ar/wp-content/uploads/Escalafon_Docente_Universitario_052026.pdf#page=5"
+    },
+    {
+      "periodo": "2026-06",
+      "basico_nominal": 545300.21,
+      "ipc_nacional": 11826.4103,
+      "fuente_salarial": "https://adusanluis.org.ar/wp-content/uploads/2026/08/2026-06-17-Instructivo-junio-2026.pdf#page=2"
+    },
+    {
+      "periodo": "2026-07",
+      "basico_nominal": 545300.21,
+      "ipc_nacional": 12076.3937,
+      "fuente_salarial": "https://adusanluis.org.ar/wp-content/uploads/2026/08/2026-06-17-Instructivo-junio-2026.pdf#page=2",
+      "nota": "Vigencia de junio sin recomposición en julio.",
+      "fuente_vigencia": "https://adusanluis.org.ar/wp-content/uploads/2026/09/Diferencia-entre-actualizaciones-salariales-a-inflacion-para-el-cumplimiento-de-la-medida-cautelar-por-la-Ley-de-Financiamiento-Universitario.-Calculo-de-la-deuda-a-julio-de-2026.pdf"
+    },
+    {
+      "periodo": "2026-08",
+      "basico_nominal": 545300.21,
+      "ipc_nacional": 12276.766,
+      "fuente_salarial": "https://adusanluis.org.ar/wp-content/uploads/2026/08/2026-06-17-Instructivo-junio-2026.pdf#page=2",
+      "nota": "Vigencia de junio sin recomposición en agosto, según la secretaria general de CONADU Histórica.",
+      "fuente_vigencia": "https://radiouniversidad.unsl.edu.ar/noticias/fracaso-la-paritaria-de-docentes-universitarios-y-habra-paro-este-miercoles/"
+    },
+    {
+      "periodo": "2026-09",
+      "basico_nominal": 561659.21,
+      "ipc_nacional": 12514.1508,
+      "fuente_salarial": "https://adiunne.org.ar/wp-content/uploads/2026/09/Instructivo-de-liquidacion-septiembre-2026.pdf#page=2"
+    },
+    {
+      "periodo": "2026-10",
+      "basico_nominal": 578508.98,
+      "ipc_nacional": 12785.9321,
+      "fuente_salarial": "https://fadiunc.org.ar/wp-content/uploads/2026/10/Instructivo-de-LiquidaciA%C2%B3n-Doc-y-No-Doc-Octubre-2026-1.pdf#page=2"
+    }
+  ]
+}
