@@ -509,6 +509,7 @@ body { background: var(--bg); color: var(--blanco); font-family: 'Inter', sans-s
   font-size: 11px; color: var(--gris); line-height: 1.8;
 }
 .fuente-box strong { color: var(--blanco); }
+.fuente-box a { color: #7EC8F0; }
 
 /* ════════════════════════════════
    BLOQUE DATOS COMPARATIVOS
@@ -1099,7 +1100,7 @@ footer {
 </style>
 
 <!-- SEO y redes sociales · GDU Catamarca -->
-<meta name="description" content="GDU Catamarca: consultá la calculadora de salarios universitarios y preuniversitarios, el Pérdida Histórica Salarial, noticias y convenio colectivo docente.">
+<meta name="description" content="GDU Catamarca: consultá la calculadora de salarios universitarios y preuniversitarios, la Pérdida Histórica Salarial, noticias y convenio colectivo docente.">
 <meta name="author" content="GDU Catamarca">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://gducatamarca.com.ar/">
@@ -1107,15 +1108,15 @@ footer {
 <meta property="og:site_name" content="GDU Catamarca">
 <meta property="og:locale" content="es_AR">
 <meta property="og:title" content="GDU Catamarca | Salarios, Pérdida salarial y noticias docentes">
-<meta property="og:description" content="GDU Catamarca: consultá la calculadora de salarios universitarios y preuniversitarios, el Pérdida Histórica Salarial, noticias y convenio colectivo docente.">
+<meta property="og:description" content="GDU Catamarca: consultá la calculadora de salarios universitarios y preuniversitarios, la Pérdida Histórica Salarial, noticias y convenio colectivo docente.">
 <meta property="og:url" content="https://gducatamarca.com.ar/">
 <meta property="og:image" content="https://gducatamarca.com.ar/preview.jpg">
 <meta property="og:image:alt" content="GDU Catamarca, información salarial docente">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="GDU Catamarca | Salarios, Pérdida salarial y noticias docentes">
-<meta name="twitter:description" content="GDU Catamarca: consultá la calculadora de salarios universitarios y preuniversitarios, el Pérdida Histórica Salarial, noticias y convenio colectivo docente.">
+<meta name="twitter:description" content="GDU Catamarca: consultá la calculadora de salarios universitarios y preuniversitarios, la Pérdida Histórica Salarial, noticias y convenio colectivo docente.">
 <meta name="twitter:image" content="https://gducatamarca.com.ar/preview.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://gducatamarca.com.ar/#organizacion","name":"GDU Catamarca","alternateName":"Gremio Docente Universitario de Catamarca","url":"https://gducatamarca.com.ar/","logo":"https://gducatamarca.com.ar/logo-gdu.png"},{"@type":"WebSite","@id":"https://gducatamarca.com.ar/#sitio","url":"https://gducatamarca.com.ar/","name":"GDU Catamarca","publisher":{"@id":"https://gducatamarca.com.ar/#organizacion"},"inLanguage":"es-AR"},{"@type":"WebPage","@id":"https://gducatamarca.com.ar/#pagina","url":"https://gducatamarca.com.ar/","name":"GDU Catamarca | Calculadora salarial y Pérdida Salarial Docente","description":"GDU Catamarca: consultá la calculadora de salarios universitarios y preuniversitarios, el Pérdida Histórica Salarial, noticias y convenio colectivo docente.","isPartOf":{"@id":"https://gducatamarca.com.ar/#sitio"},"inLanguage":"es-AR"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://gducatamarca.com.ar/#organizacion","name":"GDU Catamarca","alternateName":"Gremio Docente Universitario de Catamarca","url":"https://gducatamarca.com.ar/","logo":"https://gducatamarca.com.ar/logo-gdu.png"},{"@type":"WebSite","@id":"https://gducatamarca.com.ar/#sitio","url":"https://gducatamarca.com.ar/","name":"GDU Catamarca","publisher":{"@id":"https://gducatamarca.com.ar/#organizacion"},"inLanguage":"es-AR"},{"@type":"WebPage","@id":"https://gducatamarca.com.ar/#pagina","url":"https://gducatamarca.com.ar/","name":"GDU Catamarca | Calculadora salarial y Pérdida Salarial Docente","description":"GDU Catamarca: consultá la calculadora de salarios universitarios y preuniversitarios, la Pérdida Histórica Salarial, noticias y convenio colectivo docente.","isPartOf":{"@id":"https://gducatamarca.com.ar/#sitio"},"inLanguage":"es-AR"}]}</script>
 </head>
 <body>
 
@@ -1246,14 +1247,13 @@ footer {
     <div class="hero-logo">
       <img src="logo-gdu.png" alt="GDU Catamarca · CONADU HISTÓRICA">
     </div>
-    <p class="hero-kicker">Octubre 2026 · Datos oficiales INDEC</p>
+    <p class="hero-kicker">Octubre 2026 · Comparación del mismo mes</p>
     <h1 class="hero-title">
       DEBAJO
       <span class="accent">DE LA LÍNEA</span>
     </h1>
     <p class="hero-sub">
-      El Cargo Básico Testigo para calcular el salario docente universitario cubre apenas el <strong style="color:#FF6B6B">35,43%</strong> de la Canasta Básica Total.
-      Un cargo de referencia, números reales, una realidad inocultable.
+      El Cargo Básico Testigo para calcular el salario docente universitario cubre apenas el <strong style="color:#FF6B6B" data-comparativa="cobertura">34,23%</strong> de la Canasta Básica Total del Gran Buenos Aires para un hogar de cuatro integrantes.
     </p>
     <div class="hero-line"></div>
     <div class="hero-btns">
@@ -1275,10 +1275,10 @@ footer {
   <div class="confronta reveal">
     <div class="confronta-card salario">
       <div class="c-label">💼 Salario Docente / Cargo Básico Testigo</div>
-      <div class="c-amount">$578.508,98</div>
+      <div class="c-amount" data-comparativa="basico">$578.508,98</div>
       <hr style="border:none;border-top:1px solid rgba(255,255,255,0.08);margin:16px 0">
       <p class="c-desc">
-        Ayudante de Diplomado<br>
+        Auxiliar de Primera (Ayudante Diplomado)<br>
         Dedicación semiexclusiva (20 hs) · Sin antigüedad<br>
         <strong style="color:#7EC8F0">Instructivo de Liquidación · Octubre 2026</strong>
       </p>
@@ -1288,11 +1288,11 @@ footer {
     </div>
     <div class="confronta-card pobreza">
       <div class="c-label">🚫 Línea de Pobreza</div>
-      <div class="c-amount">$1.632.505</div>
+      <div class="c-amount" data-comparativa="cbt">$1.690.000,41</div>
       <hr style="border:none;border-top:1px solid rgba(255,255,255,0.08);margin:16px 0">
       <p class="c-desc">
         Canasta Básica Total (CBT)<br>
-        Hogar tipo de 4 integrantes (dos adultos y dos hijos menores)<br>
+        Hogar de cuatro integrantes · Gran Buenos Aires<br>
         <strong style="color:#FF6B6B">INDEC · Octubre 2026</strong>
       </p>
     </div>
@@ -1303,7 +1303,7 @@ footer {
     <div class="barra-row">
       <div class="barra-meta">
         <span class="barra-name">🚫 Línea de pobreza (CBT)</span>
-        <span class="barra-val" style="color:#FF6B6B">$1.632.505</span>
+        <span class="barra-val" style="color:#FF6B6B" data-comparativa="cbt">$1.690.000,41</span>
       </div>
       <div class="barra-track">
         <div class="barra-fill fill-cbt" data-w="100">100%</div>
@@ -1311,11 +1311,11 @@ footer {
     </div>
     <div class="barra-row">
       <div class="barra-meta">
-        <span class="barra-name">📚 Salario Ayudante de Diplomado, dedicación semiexclusiva – Sin antigüedad</span>
-        <span class="barra-val" style="color:#7EC8F0">$578.508,98</span>
+        <span class="barra-name">📚 Básico de Auxiliar de Primera · Semiexclusiva · Sin antigüedad</span>
+        <span class="barra-val" style="color:#7EC8F0" data-comparativa="basico">$578.508,98</span>
       </div>
       <div class="barra-track">
-        <div class="barra-fill fill-sal" data-w="35.43">35,43%</div>
+        <div class="barra-fill fill-sal" data-comparativa="cobertura" data-w="34.23">34,23%</div>
       </div>
     </div>
   </div>
@@ -1325,26 +1325,26 @@ footer {
   <div class="impacto-grid reveal">
     <div class="impacto-card rojo">
       <div class="ic-label">Déficit mensual</div>
-      <div class="ic-val" id="counter-deficit">-$1.053.996,02</div>
+      <div class="ic-val" id="counter-deficit" data-comparativa="deficit">-$1.111.491,43</div>
       <div class="ic-desc">Lo que le falta al sueldo para cubrir la línea de pobreza de una familia tipo</div>
     </div>
     <div class="impacto-card azul">
       <div class="ic-label">El sueldo cubre</div>
-      <div class="ic-val" id="counter-pct">35,43%</div>
-      <div class="ic-desc">De la Canasta Básica Total. Apenas la tercera parte de lo necesario para no ser pobre</div>
+      <div class="ic-val" id="counter-pct" data-comparativa="cobertura">34,23%</div>
+      <div class="ic-desc">Del valor de la CBT de un hogar de cuatro integrantes del Gran Buenos Aires</div>
     </div>
     <div class="impacto-card oro">
       <div class="ic-label">Pérdida acumulada</div>
-      <div class="ic-val" id="counter-variacion">-24,3%</div>
-      <div class="ic-desc">Pérdida de poder de compra desde noviembre 2023 (sin recomposición paritaria)</div>
+      <div class="ic-val" id="counter-variacion">-23,6%</div>
+      <div class="ic-desc">Variación del básico real de Auxiliar de Primera semiexclusivo desde noviembre de 2023</div>
     </div>
   </div>
 
   <div class="alerta reveal">
     <div class="alerta-tag">💬 Reflexión final</div>
     <p class="alerta-texto">
-      Un docente universitario AYUDANTE DIPLOMADO con dedicación semiexclusiva
-      <strong>cobra apenas la tercera parte</strong> de lo que una familia necesita para no caer en la pobreza.
+      El básico de un Auxiliar de Primera con dedicación semiexclusiva
+      <strong>cubre alrededor de un tercio</strong> de la CBT de referencia.
       Detrás de estos números hay <strong>trayectorias, vocaciones y familias</strong>
       que merecen una respuesta real.
     </p>
@@ -1352,19 +1352,22 @@ footer {
 
   <div class="preview-section reveal">
     <div class="preview-label">📸 Imagen de difusión</div>
-    <img src="preview.jpg" alt="Salario docente vs línea de pobreza · CONADU HISTÓRICA · GDU Catamarca">
+    <img src="preview.jpg" alt="Difusión del sitio web de GDU Catamarca">
   </div>
 
   <div class="fuente-box reveal">
-    <strong>🔍 Fuente oficial INDEC (octubre 2026):</strong><br>
-    Canasta Básica Total (CBT) – Línea de pobreza: $1.632.505 para un hogar de 4 integrantes.
-    Datos publicados según relevamientos oficiales de octubre 2026.<br><br>
-    <strong>📌 Salario docente:</strong>
-    Ayudante Diplomado con Dedicación Semiexclusiva – Instructivo para la liquidación de salarios
-    del personal docente de las universidades nacionales, octubre 2026.
-    Salario básico sin antigüedad ni posgrado: $578.508,98.<br><br>
-    <em style="opacity:0.7">📊 Elaboración: GDU Catamarca · CONADU HISTÓRICA.
-    El salario docente no cubre ni la tercera parte de la canasta básica total, evidenciando un déficit crítico frente a la línea de pobreza.</em>
+    <strong>Comparación de octubre de 2026</strong><br>
+    CBT del hogar 2 del Gran Buenos Aires: <strong data-comparativa="cbt">$1.690.000,41</strong>.
+    <a href="https://www.indec.gob.ar/uploads/informesdeprensa/canasta_11_26E40C7C2106.pdf">Informe del INDEC del 12 de noviembre</a>.<br>
+    Básico de Auxiliar de Primera semiexclusivo, sin antigüedad ni adicionales:
+    <strong data-comparativa="basico">$578.508,98</strong>.
+    <a href="https://fadiunc.org.ar/wp-content/uploads/2026/10/Instructivo-de-LiquidaciA%C2%B3n-Doc-y-No-Doc-Octubre-2026-1.pdf">Instructivo salarial del 13 de octubre</a>.<br><br>
+    <strong>Últimos datos del INDEC · Noviembre de 2026</strong><br>
+    IPC nacional: <strong data-indec="ipc">+1,5% mensual</strong>. Para el mismo hogar del Gran Buenos Aires, CBT:
+    <strong data-indec="cbt">$1.697.128,49</strong> y CBA: <strong data-indec="cba">$757.646,65</strong>.
+    <a href="https://www.indec.gob.ar/uploads/informesdeprensa/ipc_12_26B18011914A.pdf">Informe de IPC</a> · <a href="https://www.indec.gob.ar/uploads/informesdeprensa/canasta_12_26222F03B4C5.pdf">Informe de canastas</a>.<br>
+    La última escala salarial verificada es de octubre de 2026. La comparación usa los dos valores de octubre.<br><br>
+    <em style="opacity:0.7">Elaboración: GDU Catamarca · CONADU HISTÓRICA.</em>
   </div>
 
 </section>
@@ -1385,8 +1388,7 @@ footer {
           <span class="hl-azul">AUMENTOS</span> <span class="hl-oro">DOCENTES</span>
         </h2>
         <p class="datos-cta-desc">
-          ¿Cuánto subió la inflación oficial según el INDEC y cuánto aumentaron realmente
-          los salarios docentes sin paritarias? Visualizá el <strong>desfase acumulado</strong>
+          ¿Cuánto subió el IPC nacional y cuánto aumentó el básico nominal de Auxiliar de Primera semiexclusivo? Visualizá el <strong>desfase acumulado</strong>
           mes a mes: la brecha que el Estado no cierra y que los docentes pagan con su bolsillo.
         </p>
         <div class="datos-mini-stats">
@@ -1407,7 +1409,7 @@ footer {
         </div>
         <div class="datos-cta-legend">
           <span class="legend-badge">+31%</span>
-          <span>Según la serie histórica de salarios universitarios a octubre de 2026, se necesita una <strong>recomposición cercana al 31%</strong> para recuperar el poder de compra de noviembre de 2023.</span>
+          <span>El básico de Auxiliar de Primera semiexclusivo necesita una <strong>recomposición del 30,96%</strong> respecto de octubre de 2026 para recuperar el poder de compra de noviembre de 2023.</span>
         </div>
       </div>
       <div class="datos-cta-btn-wrap">
@@ -1433,7 +1435,7 @@ footer {
 
   <div class="calculadora-gdu reveal">
     <h2 class="calc-title">Calculadora Salarial Docente</h2>
-    <p class="calc-subtitle" id="calc-subtitle">Escala salarial octubre 2026 · GDU Catamarca</p>
+    <p class="calc-subtitle" id="calc-subtitle">Escala verificada de octubre de 2026 · Revisión al 15 de diciembre de 2026</p>
     
     <!-- Switch tipo de docente -->
     <div class="calc-tipo-switch">
@@ -1465,8 +1467,7 @@ footer {
         <div class="calc-field">
           <label class="calc-label">Antigüedad</label>
           <select id="antiguedad">
-            <option value="0.20">Sin antigüedad (garantía 20%)</option>
-            <option value="0.20">1 a 4 años (20%)</option>
+            <option value="0.20">0 a 4 años (20%)</option>
             <option value="0.30">5 a 6 años (30%)</option>
             <option value="0.40">7 a 9 años (40%)</option>
             <option value="0.50">10 a 11 años (50%)</option>
@@ -1482,8 +1483,8 @@ footer {
           <label class="calc-label">Posgrado</label>
           <select id="posgrado">
             <option value="0">No posee Posgrado</option>
-            <option value="0.20">Doctorado (20%)</option>
-            <option value="0.125">Maestría (12,5%)</option>
+            <option value="0.18">Doctorado (18%)</option>
+            <option value="0.08">Maestría (8%)</option>
             <option value="0.05">Especialización (5%)</option>
           </select>
         </div>
@@ -1542,6 +1543,7 @@ footer {
 
       <!-- DESGLOSE DEBAJO DEL NETO -->
       <div class="calc-bruto-wrap">
+        <div class="calc-bruto-linea" id="calc-adicionales"></div>
         <div class="calc-bruto-linea">Sueldo bruto: <strong id="calc-bruto">$ 0</strong></div>
         <div class="calc-descuento-linea">Descuento estimado (21%): <strong id="calc-descuento">$ 0</strong></div>
       </div>
@@ -1571,7 +1573,10 @@ footer {
         </p>
       </div>
       <div class="calc-aviso-fuente">
-        Fuentes: AGD-UBA (universitarios), Instructivo nacional y ADUNS (preuniversitarios) · Octubre 2026
+        Escala nacional y complementos verificados en el instructivo de octubre de 2026 y las grillas ADUNS.
+        La bonificación del 20% para el tramo inicial es independiente del complemento de garantía.
+        Si corresponde, la simulación aplica el complemento del instructivo sobre básico y antigüedad.
+        Las tasas de posgrado siguen el instructivo nacional y la grilla de ADUNS. Los cargos identificados como UNS usan la grilla de esa universidad.
       </div>
     </div>
 
@@ -1735,8 +1740,11 @@ window.addEventListener('load', () => {
 let SALARIOS    = {};   // dedicaciones universitarias
 let PRE_CARGOS  = {};   // cargos preuniversitarios  { nombre: basicoSinAntiguedad }
 let PRE_TRAMOS  = [];   // tramos de antigüedad preuniversitarios
+let PRE_POR_HORA = [];
+let garantiaUniversitaria;
+let periodoEscala;
 let tipoActivo  = 'universitario';
-const DESCUENTO_LEY = 0.21;  // descuento de Ley (incluye varios conceptos)
+const DESCUENTO_ESTIMADO = 0.21;
 let ultimoResultado = {
   tipo: '', dedicacion: '', cargo: '',
   antTexto: '', posTexto: '',
@@ -1746,7 +1754,7 @@ let ultimoResultado = {
 /* ════════════════════════════════
    CARGA DEL JSON
    ════════════════════════════════ */
-fetch('datos_salarios.json?v=20261120-cargos35', { cache: 'no-store' })
+fetch('datos_salarios.json?v=20261215', { cache: 'no-store' })
   .then(r => {
     if (!r.ok) throw new Error('No se pudo cargar datos_salarios.json');
     return r.json();
@@ -1756,8 +1764,14 @@ fetch('datos_salarios.json?v=20261120-cargos35', { cache: 'no-store' })
     PRE_CARGOS = (data.preuniversitarios && data.preuniversitarios.cargos) || {};
     PRE_TRAMOS = (data.preuniversitarios && data.preuniversitarios.antiguedad_tramos) || [];
 
+    PRE_POR_HORA = data.preuniversitarios.cargos_por_hora;
+    garantiaUniversitaria = data.garantia_universitaria;
+    periodoEscala = data.ultima_actualizacion;
     cargarDedicaciones();
     cargarSelectsPre();
+    cargarPosgrados('posgrado', data.adicionales_universitarios);
+    cargarPosgrados('pre-posgrado', data.adicionales_preuniversitarios);
+    actualizarComparativa(data.comparativa, data.indicadores_indec);
   })
   .catch(err => {
     console.error('Error cargando salarios:', err);
@@ -1775,20 +1789,44 @@ function formatearPesos(n) {
   return '$ ' + n.toLocaleString('es-AR', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
 }
 
-/* Dado el sueldo bruto, calcula descuento de Ley (21%) y saldo neto (sueldo de bolsillo) */
-function calcularMontos(bruto) {
-  const descuento = bruto * DESCUENTO_LEY;
-  const neto = bruto - descuento;
+function cargarPosgrados(id, tasas) {
+  const opciones = document.getElementById(id).options;
+  const titulos = { doctorado: 'Doctorado', maestria: 'Maestría', especializacion: 'Especialización' };
+  Object.entries(titulos).forEach(([clave, nombre], i) => {
+    const tasa = tasas[clave];
+    opciones[i + 1].value = tasa;
+    opciones[i + 1].textContent = `${nombre} (${(100 * tasa).toLocaleString('es-AR')}%)`;
+  });
+}
+
+function redondearImporte(importe) {
+  return Math.round((importe + 1e-9) * 100) / 100;
+}
+
+function calcularMontos(basico, tasaAntiguedad, tasaPosgrado, piso = 0) {
+  const antiguedad = redondearImporte(basico * tasaAntiguedad);
+  const posgrado = redondearImporte(basico * tasaPosgrado);
+  const garantia = redondearImporte(Math.max(0, piso - basico - antiguedad));
+  const bruto = redondearImporte(basico + antiguedad + posgrado + garantia);
+  const descuento = redondearImporte(bruto * DESCUENTO_ESTIMADO);
   return {
+    basico: formatearPesos(basico),
+    antiguedad: formatearPesos(antiguedad),
+    posgrado: formatearPesos(posgrado),
+    garantia: formatearPesos(garantia),
     bruto: formatearPesos(bruto),
     descuento: formatearPesos(descuento),
-    neto: formatearPesos(neto)
+    neto: formatearPesos(bruto - descuento)
   };
 }
 
-/* Muestra en pantalla el saldo neto, el bruto y el descuento */
 function mostrarMontosEnPantalla(montos, detalleHTML) {
   document.getElementById('calc-detalle').innerHTML = detalleHTML;
+  const desglose = [
+    `Básico: ${montos.basico}`, `Antigüedad: ${montos.antiguedad}`,
+    `Posgrado: ${montos.posgrado}`, `Garantía salarial: ${montos.garantia}`
+  ];
+  document.getElementById('calc-adicionales').textContent = desglose.join(' · ');
   document.getElementById('calc-total').textContent = montos.neto;
   document.getElementById('calc-bruto').textContent = montos.bruto;
   document.getElementById('calc-descuento').textContent = '-' + montos.descuento;
@@ -1887,10 +1925,11 @@ function calcular() {
   const antTexto = antSel.selectedOptions[0].text;
   const posTexto = posSel.selectedOptions[0].text;
   const basico = SALARIOS[dedicacion][cargo];
-  /* Los adicionales (antigüedad y posgrado) se aplican como porcentaje del básico
-     y se SUMAN entre sí (no se componen). */
-  const brutoNum = basico * (1 + antiguedad + posgrado);
-  const montos = calcularMontos(brutoNum);
+  // El instructivo de octubre detalla el complemento para Ayudante de Primera.
+  const piso = garantiaUniversitaria.cargos.includes(cargo)
+    ? garantiaUniversitaria.bruto_minimo[dedicacion]
+    : 0;
+  const montos = calcularMontos(basico, antiguedad, posgrado, piso);
 
   ultimoResultado = {
     tipo: 'Universitario',
@@ -1898,9 +1937,7 @@ function calcular() {
     cargo: cargo,
     antTexto: antTexto,
     posTexto: posTexto,
-    bruto: montos.bruto,
-    descuento: montos.descuento,
-    neto: montos.neto
+    ...montos
   };
 
   mostrarMontosEnPantalla(
@@ -1935,7 +1972,7 @@ function cargarSelectsPre() {
 
   const horasWrap = document.getElementById('pre-horas-wrap');
   if (horasWrap) {
-    const refreshHoras = () => { horasWrap.style.display = /Hora Cátedra/.test(selCargo.value) ? 'grid' : 'none'; };
+    const refreshHoras = () => { horasWrap.style.display = PRE_POR_HORA.includes(selCargo.value) ? 'grid' : 'none'; };
     selCargo.addEventListener('change', refreshHoras);
     refreshHoras();
   }
@@ -1979,17 +2016,14 @@ function calcularPre() {
 
   const antTexto = antSel.selectedOptions[0].text;
   const posTexto = posSel.selectedOptions[0].text;
-  const esHora = /Hora Cátedra/.test(cargo);
+  const esHora = PRE_POR_HORA.includes(cargo);
   const horas = esHora ? Number(document.getElementById('pre-horas').value) : 1;
   if (!Number.isInteger(horas) || horas < 1 || horas > 80) {
     alert('Ingresá una cantidad válida de horas cátedra (1 a 80).');
     return;
   }
   const basico = PRE_CARGOS[cargo] * horas;
-  /* El factor de antigüedad es multiplicador (ej. 1, 1.20…) y el posgrado es un
-     porcentaje del básico; se SUMAN de forma aditiva. */
-  const brutoNum = basico * (factor + posgrado);
-  const montos = calcularMontos(brutoNum);
+  const montos = calcularMontos(basico, factor - 1, posgrado);
 
   ultimoResultado = {
     tipo: 'Preuniversitario',
@@ -1997,9 +2031,7 @@ function calcularPre() {
     cargo: esHora ? `${cargo} (${horas} horas)` : cargo,
     antTexto: antTexto,
     posTexto: posTexto,
-    bruto: montos.bruto,
-    descuento: montos.descuento,
-    neto: montos.neto
+    ...montos
   };
 
   mostrarMontosEnPantalla(
@@ -2025,8 +2057,6 @@ function mostrarResultado() {
    PDF CALCULADORA (TICKET)
    ════════════════════════════════ */
 function descargarPDF() {
-  const { jsPDF } = window.jspdf;
-  const doc = new jsPDF();
   const r = ultimoResultado;
 
   if (!r || !r.neto) {
@@ -2034,12 +2064,17 @@ function descargarPDF() {
     return;
   }
 
+  if (!window.jspdf?.jsPDF) {
+    alert('No se pudo cargar el generador de PDF. Recargá la página e intentá de nuevo.');
+    return;
+  }
+  const doc = new window.jspdf.jsPDF();
   const fecha = new Date().toLocaleDateString('es-AR', {
     day: '2-digit', month: '2-digit', year: 'numeric'
   });
 
   const img = new Image();
-  img.src = 'logo-gdu.png';
+  img.onerror = () => alert('No se pudo cargar el logo para generar la constancia.');
   img.onload = function () {
     /* Fondo */
     doc.setFillColor(8, 17, 28);
@@ -2053,7 +2088,7 @@ function descargarPDF() {
     doc.setFontSize(8);
     doc.setFont('helvetica', 'normal');
     doc.text(`Emisión: ${fecha}`, 200, 12, { align: 'right' });
-    doc.text('Octubre 2026', 200, 20, { align: 'right' });
+    doc.text(periodoEscala, 200, 20, { align: 'right' });
 
     doc.setDrawColor(212, 160, 23);
     doc.setLineWidth(0.8);
@@ -2134,7 +2169,8 @@ function descargarPDF() {
 
     doc.setTextColor(160, 174, 192);
     doc.setFontSize(7.5);
-    doc.text('No incluye descuentos judiciales ni otros descuentos externos del empleado.', 105, 209, { align: 'center' });
+    doc.text(`Básico: ${r.basico}   |   Antigüedad: ${r.antiguedad}`, 105, 204, { align: 'center' });
+    doc.text(`Posgrado: ${r.posgrado}   |   Garantía salarial: ${r.garantia}`, 105, 212, { align: 'center' });
 
     /* Línea separadora */
     doc.setDrawColor(212, 160, 23);
@@ -2166,7 +2202,7 @@ function descargarPDF() {
     /* Fuente */
     doc.setTextColor(70, 90, 110);
     doc.setFontSize(7);
-    doc.text('Fuente: Instructivo de Liquidación Octubre 2026 · CONADU HISTÓRICA', 105, 277, { align: 'center' });
+    doc.text(`Fuentes: instructivo nacional y grillas ADUNS · ${periodoEscala}`, 105, 277, { align: 'center' });
 
     /* Pie */
     doc.setFillColor(14, 28, 45);
@@ -2185,6 +2221,7 @@ function descargarPDF() {
 
     doc.save(`Calculo_Salarial_GDU_${fecha.replace(/\//g, '-')}.pdf`);
   };
+  img.src = 'logo-gdu.png';
 }
 
 /* ════════════════════════════════
@@ -2205,7 +2242,7 @@ function descargarConvenio() {
    ════════════════════════════════ */
 function animateCounter(el, from, to, duration, prefix='', suffix='') {
   const start = performance.now();
-  const decimals = String(to).includes('.') ? String(to).split('.')[1].length : 0;
+  const decimals = el.id === 'counter-variacion' ? 1 : 2;
   function tick(now) {
     const progress = Math.min((now - start) / duration, 1);
     const ease = progress === 1 ? 1 : 1 - Math.pow(2, -10 * progress);
@@ -2228,10 +2265,40 @@ function activateBars(container) {
 }
 
 const counterMap = {
-  'counter-deficit': { from: 0, to: 1053996.02, prefix: '-$', suffix: '', duration: 1600 },
-  'counter-pct': { from: 0, to: 35.43, prefix: '', suffix: '%', duration: 1200 },
-  'counter-variacion': { from: 0, to: 24.3, prefix: '-', suffix: '%', duration: 900 },
+  'counter-deficit': { from: 0, to: 1111491.43, prefix: '-$', suffix: '', duration: 1600 },
+  'counter-pct': { from: 0, to: 34.23, prefix: '', suffix: '%', duration: 1200 },
+  'counter-variacion': { from: 0, to: 23.6, prefix: '-', suffix: '%', duration: 900 },
 };
+function actualizarComparativa(comparativa, indec) {
+  const basico = SALARIOS[comparativa.dedicacion][comparativa.cargo];
+  const cbt = comparativa.cbt_hogar_2_gba;
+  const cobertura = 100 * basico / cbt;
+  const diferencia = redondearImporte(cbt - basico);
+  const formato = n => n.toLocaleString('es-AR', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  const textos = {
+    basico: '$' + formato(basico),
+    cbt: '$' + formato(cbt),
+    cobertura: formato(cobertura) + '%',
+    deficit: (diferencia > 0 ? '-' : '') + '$' + formato(Math.abs(diferencia))
+  };
+  counterMap['counter-deficit'].to = Math.abs(diferencia);
+  counterMap['counter-deficit'].prefix = diferencia > 0 ? '-$' : '$';
+  counterMap['counter-pct'].to = redondearImporte(cobertura);
+  document.querySelectorAll('[data-comparativa]').forEach(el => {
+    el.textContent = textos[el.dataset.comparativa];
+  });
+  const indicadores = {
+    ipc: '+' + indec.ipc_nacional_mensual_pct.toLocaleString('es-AR') + '% mensual',
+    cbt: '$' + formato(indec.cbt_hogar_2_gba),
+    cba: '$' + formato(indec.cba_hogar_2_gba)
+  };
+  document.querySelectorAll('[data-indec]').forEach(el => {
+    el.textContent = indicadores[el.dataset.indec];
+  });
+  const barra = document.querySelector('.fill-sal');
+  barra.dataset.w = Math.min(cobertura, 100);
+  if (barra.classList.contains('animada')) barra.style.width = barra.dataset.w + '%';
+}
 let countersTriggered = false;
 
 const observer = new IntersectionObserver(entries => {
